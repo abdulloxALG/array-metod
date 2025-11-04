@@ -91,11 +91,3 @@ let ikniolamiza = qoshalla.slice(1,2)
 let torniolamiza = qoshalla.slice(4,5)
 let ikkiTor = ikniolamiza.concat(torniolamiza)
 console.log(ikkiTor);
-
-//////////////////////////////////////////////////////////////
-
-let ikuchtor = [1, 2, 3, 4, 5]
-let kes = ikuchtor.slice(1)
-let kess = ikuchtor.pop(5)
-console.log(kes);
-console.log(kess);
